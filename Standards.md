@@ -1,7 +1,3 @@
-Standards
-=========
-
-
 SDK
 ---
 - Projects deploying to modern platforms will target the LTS version (highest even number) of .NET.
